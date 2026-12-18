@@ -1,2 +1,0 @@
-# TAREEQI
-Android Navigation App
